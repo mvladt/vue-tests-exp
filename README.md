@@ -1,4 +1,4 @@
-# vue-exp-2
+# Vue Tests Exp
 
 This template should help get you started developing with Vue 3 in Vite.
 
